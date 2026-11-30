@@ -1,0 +1,2509 @@
+{
+  "_note": "MOCK DATA. Not from any real Azure tenant. Shapes follow public Azure REST docs.",
+  "subscriptionId": "00000000-1111-2222-3333-444444444444",
+  "resources": [
+    {
+      "id": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Compute/virtualMachines/vm-web-01",
+      "name": "vm-web-01",
+      "type": "Microsoft.Compute/virtualMachines",
+      "resourceGroup": "rg-shop-prod",
+      "location": "uaenorth",
+      "sku": "Standard_D8s_v5",
+      "monthlyCostUsd": 280.32,
+      "avgCpuPercent30d": 6,
+      "tags": {
+        "env": "prod",
+        "owner": "team-shop"
+      }
+    },
+    {
+      "id": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Compute/virtualMachines/vm-web-02",
+      "name": "vm-web-02",
+      "type": "Microsoft.Compute/virtualMachines",
+      "resourceGroup": "rg-shop-prod",
+      "location": "uaenorth",
+      "sku": "Standard_D8s_v5",
+      "monthlyCostUsd": 280.32,
+      "avgCpuPercent30d": 71,
+      "tags": {
+        "env": "prod",
+        "owner": "team-shop"
+      }
+    },
+    {
+      "id": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-analytics/providers/Microsoft.Compute/virtualMachines/vm-batch-01",
+      "name": "vm-batch-01",
+      "type": "Microsoft.Compute/virtualMachines",
+      "resourceGroup": "rg-analytics",
+      "location": "westeurope",
+      "sku": "Standard_E16s_v5",
+      "monthlyCostUsd": 735.84,
+      "avgCpuPercent30d": 3,
+      "tags": {
+        "env": "dev",
+        "owner": "team-analytics"
+      }
+    },
+    {
+      "id": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-dev/providers/Microsoft.Compute/virtualMachines/vm-dev-sneha",
+      "name": "vm-dev-sneha",
+      "type": "Microsoft.Compute/virtualMachines",
+      "resourceGroup": "rg-dev",
+      "location": "uaenorth",
+      "sku": "Standard_D4s_v5",
+      "monthlyCostUsd": 140.16,
+      "avgCpuPercent30d": 1,
+      "tags": {
+        "env": "dev",
+        "owner": "team-dev"
+      }
+    },
+    {
+      "id": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-dev/providers/Microsoft.Compute/disks/disk-old-backup",
+      "name": "disk-old-backup",
+      "type": "Microsoft.Compute/disks",
+      "resourceGroup": "rg-dev",
+      "location": "uaenorth",
+      "sku": "Premium_LRS P30",
+      "monthlyCostUsd": 135.17,
+      "avgCpuPercent30d": null,
+      "tags": {
+        "env": "dev",
+        "owner": "team-dev"
+      }
+    },
+    {
+      "id": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Storage/storageAccounts/stshopassets",
+      "name": "stshopassets",
+      "type": "Microsoft.Storage/storageAccounts",
+      "resourceGroup": "rg-shop-prod",
+      "location": "uaenorth",
+      "sku": "Standard_GRS",
+      "monthlyCostUsd": 52.1,
+      "avgCpuPercent30d": null,
+      "tags": {
+        "env": "prod",
+        "owner": "team-shop"
+      }
+    },
+    {
+      "id": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Sql/servers/databases/sql-orders",
+      "name": "sql-orders",
+      "type": "Microsoft.Sql/servers/databases",
+      "resourceGroup": "rg-shop-prod",
+      "location": "uaenorth",
+      "sku": "GP_Gen5_8",
+      "monthlyCostUsd": 1480.0,
+      "avgCpuPercent30d": 12,
+      "tags": {
+        "env": "prod",
+        "owner": "team-shop"
+      }
+    },
+    {
+      "id": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.KeyVault/vaults/kv-shop-secrets",
+      "name": "kv-shop-secrets",
+      "type": "Microsoft.KeyVault/vaults",
+      "resourceGroup": "rg-shop-prod",
+      "location": "uaenorth",
+      "sku": "standard",
+      "monthlyCostUsd": 1.2,
+      "avgCpuPercent30d": null,
+      "tags": {
+        "env": "prod",
+        "owner": "team-shop"
+      }
+    },
+    {
+      "id": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Web/sites/app-api",
+      "name": "app-api",
+      "type": "Microsoft.Web/sites",
+      "resourceGroup": "rg-shop-prod",
+      "location": "uaenorth",
+      "sku": "P2v3",
+      "monthlyCostUsd": 292.0,
+      "avgCpuPercent30d": 44,
+      "tags": {
+        "env": "prod",
+        "owner": "team-shop"
+      }
+    },
+    {
+      "id": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-dev/providers/Microsoft.Network/publicIPAddresses/pip-unused-01",
+      "name": "pip-unused-01",
+      "type": "Microsoft.Network/publicIPAddresses",
+      "resourceGroup": "rg-dev",
+      "location": "uaenorth",
+      "sku": "Standard",
+      "monthlyCostUsd": 3.65,
+      "avgCpuPercent30d": null,
+      "tags": {
+        "env": "dev",
+        "owner": "team-dev"
+      }
+    }
+  ],
+  "recommendations": [
+    {
+      "id": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Compute/virtualMachines/vm-web-01/providers/Microsoft.Advisor/recommendations/rec-001",
+      "name": "rec-001",
+      "properties": {
+        "category": "Cost",
+        "impact": "High",
+        "impactedField": "Microsoft.Compute/virtualMachines",
+        "impactedValue": "vm-web-01",
+        "resourceMetadata": {
+          "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Compute/virtualMachines/vm-web-01"
+        },
+        "shortDescription": {
+          "problem": "Right-size or shutdown underutilized virtual machines",
+          "solution": "Right-size or shutdown underutilized virtual machines"
+        },
+        "extendedProperties": {
+          "currentSku": "Standard_D8s_v5",
+          "targetSku": "Standard_D2s_v5",
+          "savingsAmount": "210.24",
+          "annualSavingsAmount": "2522.88",
+          "savingsCurrency": "USD",
+          "lookbackPeriod": "7",
+          "maxCpuP95": "10",
+          "recommendationType": "SkuChange"
+        },
+        "learnMoreLink": "https://learn.microsoft.com/azure/advisor/advisor-reference-cost-recommendations",
+        "lastUpdated": "2026-11-20T04:00:00Z"
+      }
+    },
+    {
+      "id": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-analytics/providers/Microsoft.Compute/virtualMachines/vm-batch-01/providers/Microsoft.Advisor/recommendations/rec-002",
+      "name": "rec-002",
+      "properties": {
+        "category": "Cost",
+        "impact": "High",
+        "impactedField": "Microsoft.Compute/virtualMachines",
+        "impactedValue": "vm-batch-01",
+        "resourceMetadata": {
+          "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-analytics/providers/Microsoft.Compute/virtualMachines/vm-batch-01"
+        },
+        "shortDescription": {
+          "problem": "Right-size or shutdown underutilized virtual machines",
+          "solution": "Right-size or shutdown underutilized virtual machines"
+        },
+        "extendedProperties": {
+          "currentSku": "Standard_E16s_v5",
+          "targetSku": "Standard_E4s_v5",
+          "savingsAmount": "551.88",
+          "annualSavingsAmount": "6622.56",
+          "savingsCurrency": "USD",
+          "lookbackPeriod": "7",
+          "maxCpuP95": "7",
+          "recommendationType": "SkuChange"
+        },
+        "learnMoreLink": "https://learn.microsoft.com/azure/advisor/advisor-reference-cost-recommendations",
+        "lastUpdated": "2026-11-20T04:00:00Z"
+      }
+    },
+    {
+      "id": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-dev/providers/Microsoft.Compute/virtualMachines/vm-dev-sneha/providers/Microsoft.Advisor/recommendations/rec-003",
+      "name": "rec-003",
+      "properties": {
+        "category": "Cost",
+        "impact": "Medium",
+        "impactedField": "Microsoft.Compute/virtualMachines",
+        "impactedValue": "vm-dev-sneha",
+        "resourceMetadata": {
+          "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-dev/providers/Microsoft.Compute/virtualMachines/vm-dev-sneha"
+        },
+        "shortDescription": {
+          "problem": "Right-size or shutdown underutilized virtual machines",
+          "solution": "Shut down the virtual machine"
+        },
+        "extendedProperties": {
+          "savingsAmount": "140.16",
+          "annualSavingsAmount": "1681.92",
+          "savingsCurrency": "USD",
+          "recommendationType": "Shutdown",
+          "maxCpuP95": "2"
+        },
+        "learnMoreLink": "https://learn.microsoft.com/azure/advisor/advisor-reference-cost-recommendations",
+        "lastUpdated": "2026-11-20T04:00:00Z"
+      }
+    },
+    {
+      "id": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-dev/providers/Microsoft.Compute/disks/disk-old-backup/providers/Microsoft.Advisor/recommendations/rec-004",
+      "name": "rec-004",
+      "properties": {
+        "category": "Cost",
+        "impact": "Medium",
+        "impactedField": "Microsoft.Compute/disks",
+        "impactedValue": "disk-old-backup",
+        "resourceMetadata": {
+          "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-dev/providers/Microsoft.Compute/disks/disk-old-backup"
+        },
+        "shortDescription": {
+          "problem": "Unattached disk is costing money",
+          "solution": "Delete or downgrade the unattached disk after confirming it isn't needed"
+        },
+        "extendedProperties": {
+          "savingsAmount": "135.17",
+          "annualSavingsAmount": "1622.04",
+          "savingsCurrency": "USD",
+          "diskState": "Unattached"
+        },
+        "learnMoreLink": "https://learn.microsoft.com/azure/advisor/advisor-reference-cost-recommendations",
+        "lastUpdated": "2026-11-20T04:00:00Z"
+      }
+    },
+    {
+      "id": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-dev/providers/Microsoft.Network/publicIPAddresses/pip-unused-01/providers/Microsoft.Advisor/recommendations/rec-005",
+      "name": "rec-005",
+      "properties": {
+        "category": "Cost",
+        "impact": "Low",
+        "impactedField": "Microsoft.Network/publicIPAddresses",
+        "impactedValue": "pip-unused-01",
+        "resourceMetadata": {
+          "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-dev/providers/Microsoft.Network/publicIPAddresses/pip-unused-01"
+        },
+        "shortDescription": {
+          "problem": "Delete unassociated public IP addresses to save money",
+          "solution": "Delete the public IP address"
+        },
+        "extendedProperties": {
+          "savingsAmount": "3.65",
+          "annualSavingsAmount": "43.80",
+          "savingsCurrency": "USD"
+        },
+        "learnMoreLink": "https://learn.microsoft.com/azure/advisor/advisor-reference-cost-recommendations",
+        "lastUpdated": "2026-11-20T04:00:00Z"
+      }
+    },
+    {
+      "id": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Sql/servers/databases/sql-orders/providers/Microsoft.Advisor/recommendations/rec-006",
+      "name": "rec-006",
+      "properties": {
+        "category": "Cost",
+        "impact": "Medium",
+        "impactedField": "Microsoft.Sql/servers/databases",
+        "impactedValue": "sql-orders",
+        "resourceMetadata": {
+          "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Sql/servers/databases/sql-orders"
+        },
+        "shortDescription": {
+          "problem": "Consider SQL reserved capacity to save money",
+          "solution": "Buy a 1-year reservation for GP_Gen5_8"
+        },
+        "extendedProperties": {
+          "savingsAmount": "296.00",
+          "annualSavingsAmount": "3552.00",
+          "savingsCurrency": "USD",
+          "term": "P1Y",
+          "recommendationType": "Reservation"
+        },
+        "learnMoreLink": "https://learn.microsoft.com/azure/azure-sql/database/reserved-capacity-overview",
+        "lastUpdated": "2026-11-20T04:00:00Z"
+      }
+    },
+    {
+      "id": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Storage/storageAccounts/stshopassets/providers/Microsoft.Advisor/recommendations/rec-007",
+      "name": "rec-007",
+      "properties": {
+        "category": "Security",
+        "impact": "High",
+        "impactedField": "Microsoft.Storage/storageAccounts",
+        "impactedValue": "stshopassets",
+        "resourceMetadata": {
+          "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Storage/storageAccounts/stshopassets"
+        },
+        "shortDescription": {
+          "problem": "Storage account public network access should be restricted",
+          "solution": "Disable public network access or add firewall rules"
+        },
+        "extendedProperties": {},
+        "learnMoreLink": "https://learn.microsoft.com/azure/storage/common/storage-network-security",
+        "lastUpdated": "2026-11-20T04:00:00Z"
+      }
+    },
+    {
+      "id": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.KeyVault/vaults/kv-shop-secrets/providers/Microsoft.Advisor/recommendations/rec-008",
+      "name": "rec-008",
+      "properties": {
+        "category": "HighAvailability",
+        "impact": "Medium",
+        "impactedField": "Microsoft.KeyVault/vaults",
+        "impactedValue": "kv-shop-secrets",
+        "resourceMetadata": {
+          "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.KeyVault/vaults/kv-shop-secrets"
+        },
+        "shortDescription": {
+          "problem": "Enable soft delete and purge protection on Key Vault",
+          "solution": "Turn on purge protection"
+        },
+        "extendedProperties": {},
+        "learnMoreLink": "https://learn.microsoft.com/azure/key-vault/general/soft-delete-overview",
+        "lastUpdated": "2026-11-20T04:00:00Z"
+      }
+    },
+    {
+      "id": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Compute/virtualMachines/vm-web-02/providers/Microsoft.Advisor/recommendations/rec-009",
+      "name": "rec-009",
+      "properties": {
+        "category": "HighAvailability",
+        "impact": "High",
+        "impactedField": "Microsoft.Compute/virtualMachines",
+        "impactedValue": "vm-web-02",
+        "resourceMetadata": {
+          "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Compute/virtualMachines/vm-web-02"
+        },
+        "shortDescription": {
+          "problem": "Use availability zones for better resiliency",
+          "solution": "Deploy VMs across availability zones"
+        },
+        "extendedProperties": {},
+        "learnMoreLink": "https://learn.microsoft.com/azure/reliability/availability-zones-overview",
+        "lastUpdated": "2026-11-20T04:00:00Z"
+      }
+    },
+    {
+      "id": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Web/sites/app-api/providers/Microsoft.Advisor/recommendations/rec-010",
+      "name": "rec-010",
+      "properties": {
+        "category": "Performance",
+        "impact": "Medium",
+        "impactedField": "Microsoft.Web/sites",
+        "impactedValue": "app-api",
+        "resourceMetadata": {
+          "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Web/sites/app-api"
+        },
+        "shortDescription": {
+          "problem": "Enable autoscale for your App Service plan",
+          "solution": "Configure autoscale rules"
+        },
+        "extendedProperties": {},
+        "learnMoreLink": "https://learn.microsoft.com/azure/app-service/manage-automatic-scaling",
+        "lastUpdated": "2026-11-20T04:00:00Z"
+      }
+    },
+    {
+      "id": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Sql/servers/databases/sql-orders/providers/Microsoft.Advisor/recommendations/rec-011",
+      "name": "rec-011",
+      "properties": {
+        "category": "OperationalExcellence",
+        "impact": "Low",
+        "impactedField": "Microsoft.Sql/servers/databases",
+        "impactedValue": "sql-orders",
+        "resourceMetadata": {
+          "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Sql/servers/databases/sql-orders"
+        },
+        "shortDescription": {
+          "problem": "Configure diagnostic settings to send logs to Log Analytics",
+          "solution": "Add a diagnostic setting"
+        },
+        "extendedProperties": {},
+        "learnMoreLink": "https://learn.microsoft.com/azure/azure-monitor/essentials/diagnostic-settings",
+        "lastUpdated": "2026-11-20T04:00:00Z"
+      }
+    }
+  ],
+  "costByDay": [
+    {
+      "date": "2026-10-22",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Compute/virtualMachines/vm-web-01",
+      "resourceName": "vm-web-01",
+      "costUsd": 9.01,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-10-22",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Compute/virtualMachines/vm-web-02",
+      "resourceName": "vm-web-02",
+      "costUsd": 8.69,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-10-22",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-analytics/providers/Microsoft.Compute/virtualMachines/vm-batch-01",
+      "resourceName": "vm-batch-01",
+      "costUsd": 25.27,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-10-22",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-dev/providers/Microsoft.Compute/virtualMachines/vm-dev-sneha",
+      "resourceName": "vm-dev-sneha",
+      "costUsd": 4.27,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-10-22",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-dev/providers/Microsoft.Compute/disks/disk-old-backup",
+      "resourceName": "disk-old-backup",
+      "costUsd": 4.54,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-10-22",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Storage/storageAccounts/stshopassets",
+      "resourceName": "stshopassets",
+      "costUsd": 1.69,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-10-22",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Sql/servers/databases/sql-orders",
+      "resourceName": "sql-orders",
+      "costUsd": 44.97,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-10-22",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.KeyVault/vaults/kv-shop-secrets",
+      "resourceName": "kv-shop-secrets",
+      "costUsd": 0.04,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-10-22",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Web/sites/app-api",
+      "resourceName": "app-api",
+      "costUsd": 8.83,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-10-22",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-dev/providers/Microsoft.Network/publicIPAddresses/pip-unused-01",
+      "resourceName": "pip-unused-01",
+      "costUsd": 0.12,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-10-23",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Compute/virtualMachines/vm-web-01",
+      "resourceName": "vm-web-01",
+      "costUsd": 8.54,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-10-23",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Compute/virtualMachines/vm-web-02",
+      "resourceName": "vm-web-02",
+      "costUsd": 8.58,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-10-23",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-analytics/providers/Microsoft.Compute/virtualMachines/vm-batch-01",
+      "resourceName": "vm-batch-01",
+      "costUsd": 24.16,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-10-23",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-dev/providers/Microsoft.Compute/virtualMachines/vm-dev-sneha",
+      "resourceName": "vm-dev-sneha",
+      "costUsd": 4.98,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-10-23",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-dev/providers/Microsoft.Compute/disks/disk-old-backup",
+      "resourceName": "disk-old-backup",
+      "costUsd": 4.17,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-10-23",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Storage/storageAccounts/stshopassets",
+      "resourceName": "stshopassets",
+      "costUsd": 1.64,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-10-23",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Sql/servers/databases/sql-orders",
+      "resourceName": "sql-orders",
+      "costUsd": 50.59,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-10-23",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.KeyVault/vaults/kv-shop-secrets",
+      "resourceName": "kv-shop-secrets",
+      "costUsd": 0.04,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-10-23",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Web/sites/app-api",
+      "resourceName": "app-api",
+      "costUsd": 9.88,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-10-23",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-dev/providers/Microsoft.Network/publicIPAddresses/pip-unused-01",
+      "resourceName": "pip-unused-01",
+      "costUsd": 0.12,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-10-24",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Compute/virtualMachines/vm-web-01",
+      "resourceName": "vm-web-01",
+      "costUsd": 10.23,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-10-24",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Compute/virtualMachines/vm-web-02",
+      "resourceName": "vm-web-02",
+      "costUsd": 8.5,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-10-24",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-analytics/providers/Microsoft.Compute/virtualMachines/vm-batch-01",
+      "resourceName": "vm-batch-01",
+      "costUsd": 26.29,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-10-24",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-dev/providers/Microsoft.Compute/virtualMachines/vm-dev-sneha",
+      "resourceName": "vm-dev-sneha",
+      "costUsd": 4.48,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-10-24",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-dev/providers/Microsoft.Compute/disks/disk-old-backup",
+      "resourceName": "disk-old-backup",
+      "costUsd": 4.19,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-10-24",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Storage/storageAccounts/stshopassets",
+      "resourceName": "stshopassets",
+      "costUsd": 1.6,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-10-24",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Sql/servers/databases/sql-orders",
+      "resourceName": "sql-orders",
+      "costUsd": 47.44,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-10-24",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.KeyVault/vaults/kv-shop-secrets",
+      "resourceName": "kv-shop-secrets",
+      "costUsd": 0.04,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-10-24",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Web/sites/app-api",
+      "resourceName": "app-api",
+      "costUsd": 9.11,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-10-24",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-dev/providers/Microsoft.Network/publicIPAddresses/pip-unused-01",
+      "resourceName": "pip-unused-01",
+      "costUsd": 0.12,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-10-25",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Compute/virtualMachines/vm-web-01",
+      "resourceName": "vm-web-01",
+      "costUsd": 9.6,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-10-25",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Compute/virtualMachines/vm-web-02",
+      "resourceName": "vm-web-02",
+      "costUsd": 9.11,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-10-25",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-analytics/providers/Microsoft.Compute/virtualMachines/vm-batch-01",
+      "resourceName": "vm-batch-01",
+      "costUsd": 24.76,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-10-25",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-dev/providers/Microsoft.Compute/virtualMachines/vm-dev-sneha",
+      "resourceName": "vm-dev-sneha",
+      "costUsd": 4.26,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-10-25",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-dev/providers/Microsoft.Compute/disks/disk-old-backup",
+      "resourceName": "disk-old-backup",
+      "costUsd": 4.11,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-10-25",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Storage/storageAccounts/stshopassets",
+      "resourceName": "stshopassets",
+      "costUsd": 1.63,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-10-25",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Sql/servers/databases/sql-orders",
+      "resourceName": "sql-orders",
+      "costUsd": 51.11,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-10-25",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.KeyVault/vaults/kv-shop-secrets",
+      "resourceName": "kv-shop-secrets",
+      "costUsd": 0.04,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-10-25",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Web/sites/app-api",
+      "resourceName": "app-api",
+      "costUsd": 9.37,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-10-25",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-dev/providers/Microsoft.Network/publicIPAddresses/pip-unused-01",
+      "resourceName": "pip-unused-01",
+      "costUsd": 0.12,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-10-26",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Compute/virtualMachines/vm-web-01",
+      "resourceName": "vm-web-01",
+      "costUsd": 9.26,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-10-26",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Compute/virtualMachines/vm-web-02",
+      "resourceName": "vm-web-02",
+      "costUsd": 8.97,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-10-26",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-analytics/providers/Microsoft.Compute/virtualMachines/vm-batch-01",
+      "resourceName": "vm-batch-01",
+      "costUsd": 25.97,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-10-26",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-dev/providers/Microsoft.Compute/virtualMachines/vm-dev-sneha",
+      "resourceName": "vm-dev-sneha",
+      "costUsd": 4.86,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-10-26",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-dev/providers/Microsoft.Compute/disks/disk-old-backup",
+      "resourceName": "disk-old-backup",
+      "costUsd": 4.28,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-10-26",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Storage/storageAccounts/stshopassets",
+      "resourceName": "stshopassets",
+      "costUsd": 1.76,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-10-26",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Sql/servers/databases/sql-orders",
+      "resourceName": "sql-orders",
+      "costUsd": 49.58,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-10-26",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.KeyVault/vaults/kv-shop-secrets",
+      "resourceName": "kv-shop-secrets",
+      "costUsd": 0.04,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-10-26",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Web/sites/app-api",
+      "resourceName": "app-api",
+      "costUsd": 10.18,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-10-26",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-dev/providers/Microsoft.Network/publicIPAddresses/pip-unused-01",
+      "resourceName": "pip-unused-01",
+      "costUsd": 0.12,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-10-27",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Compute/virtualMachines/vm-web-01",
+      "resourceName": "vm-web-01",
+      "costUsd": 10.24,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-10-27",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Compute/virtualMachines/vm-web-02",
+      "resourceName": "vm-web-02",
+      "costUsd": 8.63,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-10-27",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-analytics/providers/Microsoft.Compute/virtualMachines/vm-batch-01",
+      "resourceName": "vm-batch-01",
+      "costUsd": 24.13,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-10-27",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-dev/providers/Microsoft.Compute/virtualMachines/vm-dev-sneha",
+      "resourceName": "vm-dev-sneha",
+      "costUsd": 4.91,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-10-27",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-dev/providers/Microsoft.Compute/disks/disk-old-backup",
+      "resourceName": "disk-old-backup",
+      "costUsd": 4.19,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-10-27",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Storage/storageAccounts/stshopassets",
+      "resourceName": "stshopassets",
+      "costUsd": 1.73,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-10-27",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Sql/servers/databases/sql-orders",
+      "resourceName": "sql-orders",
+      "costUsd": 44.79,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-10-27",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.KeyVault/vaults/kv-shop-secrets",
+      "resourceName": "kv-shop-secrets",
+      "costUsd": 0.04,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-10-27",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Web/sites/app-api",
+      "resourceName": "app-api",
+      "costUsd": 10.25,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-10-27",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-dev/providers/Microsoft.Network/publicIPAddresses/pip-unused-01",
+      "resourceName": "pip-unused-01",
+      "costUsd": 0.12,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-10-28",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Compute/virtualMachines/vm-web-01",
+      "resourceName": "vm-web-01",
+      "costUsd": 10.05,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-10-28",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Compute/virtualMachines/vm-web-02",
+      "resourceName": "vm-web-02",
+      "costUsd": 9.0,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-10-28",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-analytics/providers/Microsoft.Compute/virtualMachines/vm-batch-01",
+      "resourceName": "vm-batch-01",
+      "costUsd": 25.49,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-10-28",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-dev/providers/Microsoft.Compute/virtualMachines/vm-dev-sneha",
+      "resourceName": "vm-dev-sneha",
+      "costUsd": 4.76,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-10-28",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-dev/providers/Microsoft.Compute/disks/disk-old-backup",
+      "resourceName": "disk-old-backup",
+      "costUsd": 4.58,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-10-28",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Storage/storageAccounts/stshopassets",
+      "resourceName": "stshopassets",
+      "costUsd": 1.72,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-10-28",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Sql/servers/databases/sql-orders",
+      "resourceName": "sql-orders",
+      "costUsd": 52.69,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-10-28",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.KeyVault/vaults/kv-shop-secrets",
+      "resourceName": "kv-shop-secrets",
+      "costUsd": 0.04,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-10-28",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Web/sites/app-api",
+      "resourceName": "app-api",
+      "costUsd": 9.68,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-10-28",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-dev/providers/Microsoft.Network/publicIPAddresses/pip-unused-01",
+      "resourceName": "pip-unused-01",
+      "costUsd": 0.13,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-10-29",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Compute/virtualMachines/vm-web-01",
+      "resourceName": "vm-web-01",
+      "costUsd": 8.52,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-10-29",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Compute/virtualMachines/vm-web-02",
+      "resourceName": "vm-web-02",
+      "costUsd": 9.72,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-10-29",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-analytics/providers/Microsoft.Compute/virtualMachines/vm-batch-01",
+      "resourceName": "vm-batch-01",
+      "costUsd": 25.25,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-10-29",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-dev/providers/Microsoft.Compute/virtualMachines/vm-dev-sneha",
+      "resourceName": "vm-dev-sneha",
+      "costUsd": 5.13,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-10-29",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-dev/providers/Microsoft.Compute/disks/disk-old-backup",
+      "resourceName": "disk-old-backup",
+      "costUsd": 4.8,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-10-29",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Storage/storageAccounts/stshopassets",
+      "resourceName": "stshopassets",
+      "costUsd": 1.66,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-10-29",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Sql/servers/databases/sql-orders",
+      "resourceName": "sql-orders",
+      "costUsd": 48.21,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-10-29",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.KeyVault/vaults/kv-shop-secrets",
+      "resourceName": "kv-shop-secrets",
+      "costUsd": 0.04,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-10-29",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Web/sites/app-api",
+      "resourceName": "app-api",
+      "costUsd": 8.8,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-10-29",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-dev/providers/Microsoft.Network/publicIPAddresses/pip-unused-01",
+      "resourceName": "pip-unused-01",
+      "costUsd": 0.12,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-10-30",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Compute/virtualMachines/vm-web-01",
+      "resourceName": "vm-web-01",
+      "costUsd": 8.72,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-10-30",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Compute/virtualMachines/vm-web-02",
+      "resourceName": "vm-web-02",
+      "costUsd": 8.63,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-10-30",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-analytics/providers/Microsoft.Compute/virtualMachines/vm-batch-01",
+      "resourceName": "vm-batch-01",
+      "costUsd": 22.36,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-10-30",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-dev/providers/Microsoft.Compute/virtualMachines/vm-dev-sneha",
+      "resourceName": "vm-dev-sneha",
+      "costUsd": 4.92,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-10-30",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-dev/providers/Microsoft.Compute/disks/disk-old-backup",
+      "resourceName": "disk-old-backup",
+      "costUsd": 4.17,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-10-30",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Storage/storageAccounts/stshopassets",
+      "resourceName": "stshopassets",
+      "costUsd": 1.65,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-10-30",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Sql/servers/databases/sql-orders",
+      "resourceName": "sql-orders",
+      "costUsd": 48.26,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-10-30",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.KeyVault/vaults/kv-shop-secrets",
+      "resourceName": "kv-shop-secrets",
+      "costUsd": 0.04,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-10-30",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Web/sites/app-api",
+      "resourceName": "app-api",
+      "costUsd": 8.92,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-10-30",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-dev/providers/Microsoft.Network/publicIPAddresses/pip-unused-01",
+      "resourceName": "pip-unused-01",
+      "costUsd": 0.12,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-10-31",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Compute/virtualMachines/vm-web-01",
+      "resourceName": "vm-web-01",
+      "costUsd": 9.44,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-10-31",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Compute/virtualMachines/vm-web-02",
+      "resourceName": "vm-web-02",
+      "costUsd": 10.06,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-10-31",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-analytics/providers/Microsoft.Compute/virtualMachines/vm-batch-01",
+      "resourceName": "vm-batch-01",
+      "costUsd": 26.09,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-10-31",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-dev/providers/Microsoft.Compute/virtualMachines/vm-dev-sneha",
+      "resourceName": "vm-dev-sneha",
+      "costUsd": 5.01,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-10-31",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-dev/providers/Microsoft.Compute/disks/disk-old-backup",
+      "resourceName": "disk-old-backup",
+      "costUsd": 4.31,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-10-31",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Storage/storageAccounts/stshopassets",
+      "resourceName": "stshopassets",
+      "costUsd": 1.71,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-10-31",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Sql/servers/databases/sql-orders",
+      "resourceName": "sql-orders",
+      "costUsd": 47.94,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-10-31",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.KeyVault/vaults/kv-shop-secrets",
+      "resourceName": "kv-shop-secrets",
+      "costUsd": 0.04,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-10-31",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Web/sites/app-api",
+      "resourceName": "app-api",
+      "costUsd": 10.62,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-10-31",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-dev/providers/Microsoft.Network/publicIPAddresses/pip-unused-01",
+      "resourceName": "pip-unused-01",
+      "costUsd": 0.11,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-01",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Compute/virtualMachines/vm-web-01",
+      "resourceName": "vm-web-01",
+      "costUsd": 8.74,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-01",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Compute/virtualMachines/vm-web-02",
+      "resourceName": "vm-web-02",
+      "costUsd": 8.84,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-01",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-analytics/providers/Microsoft.Compute/virtualMachines/vm-batch-01",
+      "resourceName": "vm-batch-01",
+      "costUsd": 23.22,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-01",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-dev/providers/Microsoft.Compute/virtualMachines/vm-dev-sneha",
+      "resourceName": "vm-dev-sneha",
+      "costUsd": 4.66,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-01",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-dev/providers/Microsoft.Compute/disks/disk-old-backup",
+      "resourceName": "disk-old-backup",
+      "costUsd": 4.59,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-01",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Storage/storageAccounts/stshopassets",
+      "resourceName": "stshopassets",
+      "costUsd": 1.65,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-01",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Sql/servers/databases/sql-orders",
+      "resourceName": "sql-orders",
+      "costUsd": 44.44,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-01",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.KeyVault/vaults/kv-shop-secrets",
+      "resourceName": "kv-shop-secrets",
+      "costUsd": 0.04,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-01",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Web/sites/app-api",
+      "resourceName": "app-api",
+      "costUsd": 9.48,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-01",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-dev/providers/Microsoft.Network/publicIPAddresses/pip-unused-01",
+      "resourceName": "pip-unused-01",
+      "costUsd": 0.12,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-02",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Compute/virtualMachines/vm-web-01",
+      "resourceName": "vm-web-01",
+      "costUsd": 10.19,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-02",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Compute/virtualMachines/vm-web-02",
+      "resourceName": "vm-web-02",
+      "costUsd": 9.7,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-02",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-analytics/providers/Microsoft.Compute/virtualMachines/vm-batch-01",
+      "resourceName": "vm-batch-01",
+      "costUsd": 24.6,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-02",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-dev/providers/Microsoft.Compute/virtualMachines/vm-dev-sneha",
+      "resourceName": "vm-dev-sneha",
+      "costUsd": 4.78,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-02",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-dev/providers/Microsoft.Compute/disks/disk-old-backup",
+      "resourceName": "disk-old-backup",
+      "costUsd": 4.66,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-02",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Storage/storageAccounts/stshopassets",
+      "resourceName": "stshopassets",
+      "costUsd": 1.58,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-02",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Sql/servers/databases/sql-orders",
+      "resourceName": "sql-orders",
+      "costUsd": 53.28,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-02",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.KeyVault/vaults/kv-shop-secrets",
+      "resourceName": "kv-shop-secrets",
+      "costUsd": 0.04,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-02",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Web/sites/app-api",
+      "resourceName": "app-api",
+      "costUsd": 10.46,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-02",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-dev/providers/Microsoft.Network/publicIPAddresses/pip-unused-01",
+      "resourceName": "pip-unused-01",
+      "costUsd": 0.13,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-03",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Compute/virtualMachines/vm-web-01",
+      "resourceName": "vm-web-01",
+      "costUsd": 9.14,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-03",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Compute/virtualMachines/vm-web-02",
+      "resourceName": "vm-web-02",
+      "costUsd": 9.16,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-03",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-analytics/providers/Microsoft.Compute/virtualMachines/vm-batch-01",
+      "resourceName": "vm-batch-01",
+      "costUsd": 22.58,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-03",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-dev/providers/Microsoft.Compute/virtualMachines/vm-dev-sneha",
+      "resourceName": "vm-dev-sneha",
+      "costUsd": 4.8,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-03",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-dev/providers/Microsoft.Compute/disks/disk-old-backup",
+      "resourceName": "disk-old-backup",
+      "costUsd": 4.11,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-03",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Storage/storageAccounts/stshopassets",
+      "resourceName": "stshopassets",
+      "costUsd": 1.59,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-03",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Sql/servers/databases/sql-orders",
+      "resourceName": "sql-orders",
+      "costUsd": 46.46,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-03",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.KeyVault/vaults/kv-shop-secrets",
+      "resourceName": "kv-shop-secrets",
+      "costUsd": 0.04,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-03",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Web/sites/app-api",
+      "resourceName": "app-api",
+      "costUsd": 9.42,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-03",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-dev/providers/Microsoft.Network/publicIPAddresses/pip-unused-01",
+      "resourceName": "pip-unused-01",
+      "costUsd": 0.11,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-04",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Compute/virtualMachines/vm-web-01",
+      "resourceName": "vm-web-01",
+      "costUsd": 8.41,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-04",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Compute/virtualMachines/vm-web-02",
+      "resourceName": "vm-web-02",
+      "costUsd": 8.69,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-04",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-analytics/providers/Microsoft.Compute/virtualMachines/vm-batch-01",
+      "resourceName": "vm-batch-01",
+      "costUsd": 22.57,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-04",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-dev/providers/Microsoft.Compute/virtualMachines/vm-dev-sneha",
+      "resourceName": "vm-dev-sneha",
+      "costUsd": 4.54,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-04",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-dev/providers/Microsoft.Compute/disks/disk-old-backup",
+      "resourceName": "disk-old-backup",
+      "costUsd": 4.08,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-04",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Storage/storageAccounts/stshopassets",
+      "resourceName": "stshopassets",
+      "costUsd": 1.87,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-04",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Sql/servers/databases/sql-orders",
+      "resourceName": "sql-orders",
+      "costUsd": 50.46,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-04",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.KeyVault/vaults/kv-shop-secrets",
+      "resourceName": "kv-shop-secrets",
+      "costUsd": 0.04,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-04",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Web/sites/app-api",
+      "resourceName": "app-api",
+      "costUsd": 9.25,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-04",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-dev/providers/Microsoft.Network/publicIPAddresses/pip-unused-01",
+      "resourceName": "pip-unused-01",
+      "costUsd": 0.12,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-05",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Compute/virtualMachines/vm-web-01",
+      "resourceName": "vm-web-01",
+      "costUsd": 9.09,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-05",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Compute/virtualMachines/vm-web-02",
+      "resourceName": "vm-web-02",
+      "costUsd": 8.64,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-05",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-analytics/providers/Microsoft.Compute/virtualMachines/vm-batch-01",
+      "resourceName": "vm-batch-01",
+      "costUsd": 26.24,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-05",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-dev/providers/Microsoft.Compute/virtualMachines/vm-dev-sneha",
+      "resourceName": "vm-dev-sneha",
+      "costUsd": 5.13,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-05",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-dev/providers/Microsoft.Compute/disks/disk-old-backup",
+      "resourceName": "disk-old-backup",
+      "costUsd": 4.48,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-05",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Storage/storageAccounts/stshopassets",
+      "resourceName": "stshopassets",
+      "costUsd": 1.73,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-05",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Sql/servers/databases/sql-orders",
+      "resourceName": "sql-orders",
+      "costUsd": 45.25,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-05",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.KeyVault/vaults/kv-shop-secrets",
+      "resourceName": "kv-shop-secrets",
+      "costUsd": 0.04,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-05",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Web/sites/app-api",
+      "resourceName": "app-api",
+      "costUsd": 9.43,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-05",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-dev/providers/Microsoft.Network/publicIPAddresses/pip-unused-01",
+      "resourceName": "pip-unused-01",
+      "costUsd": 0.12,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-06",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Compute/virtualMachines/vm-web-01",
+      "resourceName": "vm-web-01",
+      "costUsd": 9.96,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-06",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Compute/virtualMachines/vm-web-02",
+      "resourceName": "vm-web-02",
+      "costUsd": 8.71,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-06",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-analytics/providers/Microsoft.Compute/virtualMachines/vm-batch-01",
+      "resourceName": "vm-batch-01",
+      "costUsd": 22.19,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-06",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-dev/providers/Microsoft.Compute/virtualMachines/vm-dev-sneha",
+      "resourceName": "vm-dev-sneha",
+      "costUsd": 5.09,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-06",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-dev/providers/Microsoft.Compute/disks/disk-old-backup",
+      "resourceName": "disk-old-backup",
+      "costUsd": 4.53,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-06",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Storage/storageAccounts/stshopassets",
+      "resourceName": "stshopassets",
+      "costUsd": 1.61,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-06",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Sql/servers/databases/sql-orders",
+      "resourceName": "sql-orders",
+      "costUsd": 49.76,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-06",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.KeyVault/vaults/kv-shop-secrets",
+      "resourceName": "kv-shop-secrets",
+      "costUsd": 0.04,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-06",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Web/sites/app-api",
+      "resourceName": "app-api",
+      "costUsd": 9.79,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-06",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-dev/providers/Microsoft.Network/publicIPAddresses/pip-unused-01",
+      "resourceName": "pip-unused-01",
+      "costUsd": 0.13,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-07",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Compute/virtualMachines/vm-web-01",
+      "resourceName": "vm-web-01",
+      "costUsd": 10.02,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-07",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Compute/virtualMachines/vm-web-02",
+      "resourceName": "vm-web-02",
+      "costUsd": 9.71,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-07",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-analytics/providers/Microsoft.Compute/virtualMachines/vm-batch-01",
+      "resourceName": "vm-batch-01",
+      "costUsd": 23.36,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-07",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-dev/providers/Microsoft.Compute/virtualMachines/vm-dev-sneha",
+      "resourceName": "vm-dev-sneha",
+      "costUsd": 4.55,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-07",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-dev/providers/Microsoft.Compute/disks/disk-old-backup",
+      "resourceName": "disk-old-backup",
+      "costUsd": 4.21,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-07",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Storage/storageAccounts/stshopassets",
+      "resourceName": "stshopassets",
+      "costUsd": 1.83,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-07",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Sql/servers/databases/sql-orders",
+      "resourceName": "sql-orders",
+      "costUsd": 49.65,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-07",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.KeyVault/vaults/kv-shop-secrets",
+      "resourceName": "kv-shop-secrets",
+      "costUsd": 0.04,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-07",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Web/sites/app-api",
+      "resourceName": "app-api",
+      "costUsd": 9.4,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-07",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-dev/providers/Microsoft.Network/publicIPAddresses/pip-unused-01",
+      "resourceName": "pip-unused-01",
+      "costUsd": 0.11,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-08",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Compute/virtualMachines/vm-web-01",
+      "resourceName": "vm-web-01",
+      "costUsd": 9.93,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-08",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Compute/virtualMachines/vm-web-02",
+      "resourceName": "vm-web-02",
+      "costUsd": 10.25,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-08",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-analytics/providers/Microsoft.Compute/virtualMachines/vm-batch-01",
+      "resourceName": "vm-batch-01",
+      "costUsd": 26.26,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-08",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-dev/providers/Microsoft.Compute/virtualMachines/vm-dev-sneha",
+      "resourceName": "vm-dev-sneha",
+      "costUsd": 4.96,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-08",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-dev/providers/Microsoft.Compute/disks/disk-old-backup",
+      "resourceName": "disk-old-backup",
+      "costUsd": 4.79,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-08",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Storage/storageAccounts/stshopassets",
+      "resourceName": "stshopassets",
+      "costUsd": 1.82,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-08",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Sql/servers/databases/sql-orders",
+      "resourceName": "sql-orders",
+      "costUsd": 46.64,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-08",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.KeyVault/vaults/kv-shop-secrets",
+      "resourceName": "kv-shop-secrets",
+      "costUsd": 0.04,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-08",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Web/sites/app-api",
+      "resourceName": "app-api",
+      "costUsd": 9.45,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-08",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-dev/providers/Microsoft.Network/publicIPAddresses/pip-unused-01",
+      "resourceName": "pip-unused-01",
+      "costUsd": 0.11,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-09",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Compute/virtualMachines/vm-web-01",
+      "resourceName": "vm-web-01",
+      "costUsd": 8.46,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-09",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Compute/virtualMachines/vm-web-02",
+      "resourceName": "vm-web-02",
+      "costUsd": 8.93,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-09",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-analytics/providers/Microsoft.Compute/virtualMachines/vm-batch-01",
+      "resourceName": "vm-batch-01",
+      "costUsd": 23.35,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-09",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-dev/providers/Microsoft.Compute/virtualMachines/vm-dev-sneha",
+      "resourceName": "vm-dev-sneha",
+      "costUsd": 4.85,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-09",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-dev/providers/Microsoft.Compute/disks/disk-old-backup",
+      "resourceName": "disk-old-backup",
+      "costUsd": 4.92,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-09",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Storage/storageAccounts/stshopassets",
+      "resourceName": "stshopassets",
+      "costUsd": 1.72,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-09",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Sql/servers/databases/sql-orders",
+      "resourceName": "sql-orders",
+      "costUsd": 53.65,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-09",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.KeyVault/vaults/kv-shop-secrets",
+      "resourceName": "kv-shop-secrets",
+      "costUsd": 0.04,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-09",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Web/sites/app-api",
+      "resourceName": "app-api",
+      "costUsd": 10.62,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-09",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-dev/providers/Microsoft.Network/publicIPAddresses/pip-unused-01",
+      "resourceName": "pip-unused-01",
+      "costUsd": 0.12,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-10",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Compute/virtualMachines/vm-web-01",
+      "resourceName": "vm-web-01",
+      "costUsd": 8.82,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-10",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Compute/virtualMachines/vm-web-02",
+      "resourceName": "vm-web-02",
+      "costUsd": 8.83,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-10",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-analytics/providers/Microsoft.Compute/virtualMachines/vm-batch-01",
+      "resourceName": "vm-batch-01",
+      "costUsd": 23.04,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-10",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-dev/providers/Microsoft.Compute/virtualMachines/vm-dev-sneha",
+      "resourceName": "vm-dev-sneha",
+      "costUsd": 4.4,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-10",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-dev/providers/Microsoft.Compute/disks/disk-old-backup",
+      "resourceName": "disk-old-backup",
+      "costUsd": 4.62,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-10",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Storage/storageAccounts/stshopassets",
+      "resourceName": "stshopassets",
+      "costUsd": 1.88,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-10",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Sql/servers/databases/sql-orders",
+      "resourceName": "sql-orders",
+      "costUsd": 52.69,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-10",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.KeyVault/vaults/kv-shop-secrets",
+      "resourceName": "kv-shop-secrets",
+      "costUsd": 0.04,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-10",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Web/sites/app-api",
+      "resourceName": "app-api",
+      "costUsd": 10.03,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-10",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-dev/providers/Microsoft.Network/publicIPAddresses/pip-unused-01",
+      "resourceName": "pip-unused-01",
+      "costUsd": 0.13,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-11",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Compute/virtualMachines/vm-web-01",
+      "resourceName": "vm-web-01",
+      "costUsd": 8.57,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-11",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Compute/virtualMachines/vm-web-02",
+      "resourceName": "vm-web-02",
+      "costUsd": 9.64,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-11",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-analytics/providers/Microsoft.Compute/virtualMachines/vm-batch-01",
+      "resourceName": "vm-batch-01",
+      "costUsd": 26.54,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-11",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-dev/providers/Microsoft.Compute/virtualMachines/vm-dev-sneha",
+      "resourceName": "vm-dev-sneha",
+      "costUsd": 4.94,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-11",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-dev/providers/Microsoft.Compute/disks/disk-old-backup",
+      "resourceName": "disk-old-backup",
+      "costUsd": 4.73,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-11",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Storage/storageAccounts/stshopassets",
+      "resourceName": "stshopassets",
+      "costUsd": 1.73,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-11",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Sql/servers/databases/sql-orders",
+      "resourceName": "sql-orders",
+      "costUsd": 46.16,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-11",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.KeyVault/vaults/kv-shop-secrets",
+      "resourceName": "kv-shop-secrets",
+      "costUsd": 0.04,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-11",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Web/sites/app-api",
+      "resourceName": "app-api",
+      "costUsd": 9.41,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-11",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-dev/providers/Microsoft.Network/publicIPAddresses/pip-unused-01",
+      "resourceName": "pip-unused-01",
+      "costUsd": 0.13,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-12",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Compute/virtualMachines/vm-web-01",
+      "resourceName": "vm-web-01",
+      "costUsd": 10.23,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-12",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Compute/virtualMachines/vm-web-02",
+      "resourceName": "vm-web-02",
+      "costUsd": 9.15,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-12",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-analytics/providers/Microsoft.Compute/virtualMachines/vm-batch-01",
+      "resourceName": "vm-batch-01",
+      "costUsd": 24.04,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-12",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-dev/providers/Microsoft.Compute/virtualMachines/vm-dev-sneha",
+      "resourceName": "vm-dev-sneha",
+      "costUsd": 5.09,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-12",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-dev/providers/Microsoft.Compute/disks/disk-old-backup",
+      "resourceName": "disk-old-backup",
+      "costUsd": 4.71,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-12",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Storage/storageAccounts/stshopassets",
+      "resourceName": "stshopassets",
+      "costUsd": 1.62,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-12",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Sql/servers/databases/sql-orders",
+      "resourceName": "sql-orders",
+      "costUsd": 45.65,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-12",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.KeyVault/vaults/kv-shop-secrets",
+      "resourceName": "kv-shop-secrets",
+      "costUsd": 0.04,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-12",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Web/sites/app-api",
+      "resourceName": "app-api",
+      "costUsd": 10.52,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-12",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-dev/providers/Microsoft.Network/publicIPAddresses/pip-unused-01",
+      "resourceName": "pip-unused-01",
+      "costUsd": 0.13,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-13",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Compute/virtualMachines/vm-web-01",
+      "resourceName": "vm-web-01",
+      "costUsd": 8.68,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-13",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Compute/virtualMachines/vm-web-02",
+      "resourceName": "vm-web-02",
+      "costUsd": 9.95,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-13",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-analytics/providers/Microsoft.Compute/virtualMachines/vm-batch-01",
+      "resourceName": "vm-batch-01",
+      "costUsd": 26.88,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-13",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-dev/providers/Microsoft.Compute/virtualMachines/vm-dev-sneha",
+      "resourceName": "vm-dev-sneha",
+      "costUsd": 4.82,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-13",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-dev/providers/Microsoft.Compute/disks/disk-old-backup",
+      "resourceName": "disk-old-backup",
+      "costUsd": 4.37,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-13",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Storage/storageAccounts/stshopassets",
+      "resourceName": "stshopassets",
+      "costUsd": 1.75,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-13",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Sql/servers/databases/sql-orders",
+      "resourceName": "sql-orders",
+      "costUsd": 45.69,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-13",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.KeyVault/vaults/kv-shop-secrets",
+      "resourceName": "kv-shop-secrets",
+      "costUsd": 0.04,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-13",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Web/sites/app-api",
+      "resourceName": "app-api",
+      "costUsd": 10.65,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-13",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-dev/providers/Microsoft.Network/publicIPAddresses/pip-unused-01",
+      "resourceName": "pip-unused-01",
+      "costUsd": 0.13,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-14",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Compute/virtualMachines/vm-web-01",
+      "resourceName": "vm-web-01",
+      "costUsd": 9.39,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-14",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Compute/virtualMachines/vm-web-02",
+      "resourceName": "vm-web-02",
+      "costUsd": 10.15,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-14",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-analytics/providers/Microsoft.Compute/virtualMachines/vm-batch-01",
+      "resourceName": "vm-batch-01",
+      "costUsd": 24.2,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-14",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-dev/providers/Microsoft.Compute/virtualMachines/vm-dev-sneha",
+      "resourceName": "vm-dev-sneha",
+      "costUsd": 5.02,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-14",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-dev/providers/Microsoft.Compute/disks/disk-old-backup",
+      "resourceName": "disk-old-backup",
+      "costUsd": 4.8,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-14",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Storage/storageAccounts/stshopassets",
+      "resourceName": "stshopassets",
+      "costUsd": 1.64,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-14",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Sql/servers/databases/sql-orders",
+      "resourceName": "sql-orders",
+      "costUsd": 46.88,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-14",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.KeyVault/vaults/kv-shop-secrets",
+      "resourceName": "kv-shop-secrets",
+      "costUsd": 0.04,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-14",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Web/sites/app-api",
+      "resourceName": "app-api",
+      "costUsd": 9.23,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-14",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-dev/providers/Microsoft.Network/publicIPAddresses/pip-unused-01",
+      "resourceName": "pip-unused-01",
+      "costUsd": 0.12,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-15",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Compute/virtualMachines/vm-web-01",
+      "resourceName": "vm-web-01",
+      "costUsd": 8.89,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-15",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Compute/virtualMachines/vm-web-02",
+      "resourceName": "vm-web-02",
+      "costUsd": 9.19,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-15",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-analytics/providers/Microsoft.Compute/virtualMachines/vm-batch-01",
+      "resourceName": "vm-batch-01",
+      "costUsd": 22.72,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-15",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-dev/providers/Microsoft.Compute/virtualMachines/vm-dev-sneha",
+      "resourceName": "vm-dev-sneha",
+      "costUsd": 5.06,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-15",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-dev/providers/Microsoft.Compute/disks/disk-old-backup",
+      "resourceName": "disk-old-backup",
+      "costUsd": 4.37,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-15",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Storage/storageAccounts/stshopassets",
+      "resourceName": "stshopassets",
+      "costUsd": 1.72,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-15",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Sql/servers/databases/sql-orders",
+      "resourceName": "sql-orders",
+      "costUsd": 50.16,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-15",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.KeyVault/vaults/kv-shop-secrets",
+      "resourceName": "kv-shop-secrets",
+      "costUsd": 0.04,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-15",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Web/sites/app-api",
+      "resourceName": "app-api",
+      "costUsd": 9.58,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-15",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-dev/providers/Microsoft.Network/publicIPAddresses/pip-unused-01",
+      "resourceName": "pip-unused-01",
+      "costUsd": 0.13,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-16",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Compute/virtualMachines/vm-web-01",
+      "resourceName": "vm-web-01",
+      "costUsd": 9.35,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-16",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Compute/virtualMachines/vm-web-02",
+      "resourceName": "vm-web-02",
+      "costUsd": 9.4,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-16",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-analytics/providers/Microsoft.Compute/virtualMachines/vm-batch-01",
+      "resourceName": "vm-batch-01",
+      "costUsd": 24.64,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-16",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-dev/providers/Microsoft.Compute/virtualMachines/vm-dev-sneha",
+      "resourceName": "vm-dev-sneha",
+      "costUsd": 4.22,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-16",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-dev/providers/Microsoft.Compute/disks/disk-old-backup",
+      "resourceName": "disk-old-backup",
+      "costUsd": 4.45,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-16",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Storage/storageAccounts/stshopassets",
+      "resourceName": "stshopassets",
+      "costUsd": 1.63,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-16",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Sql/servers/databases/sql-orders",
+      "resourceName": "sql-orders",
+      "costUsd": 44.44,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-16",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.KeyVault/vaults/kv-shop-secrets",
+      "resourceName": "kv-shop-secrets",
+      "costUsd": 0.04,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-16",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Web/sites/app-api",
+      "resourceName": "app-api",
+      "costUsd": 9.1,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-16",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-dev/providers/Microsoft.Network/publicIPAddresses/pip-unused-01",
+      "resourceName": "pip-unused-01",
+      "costUsd": 0.12,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-17",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Compute/virtualMachines/vm-web-01",
+      "resourceName": "vm-web-01",
+      "costUsd": 9.76,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-17",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Compute/virtualMachines/vm-web-02",
+      "resourceName": "vm-web-02",
+      "costUsd": 9.45,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-17",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-analytics/providers/Microsoft.Compute/virtualMachines/vm-batch-01",
+      "resourceName": "vm-batch-01",
+      "costUsd": 23.67,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-17",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-dev/providers/Microsoft.Compute/virtualMachines/vm-dev-sneha",
+      "resourceName": "vm-dev-sneha",
+      "costUsd": 4.69,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-17",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-dev/providers/Microsoft.Compute/disks/disk-old-backup",
+      "resourceName": "disk-old-backup",
+      "costUsd": 4.56,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-17",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Storage/storageAccounts/stshopassets",
+      "resourceName": "stshopassets",
+      "costUsd": 1.84,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-17",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Sql/servers/databases/sql-orders",
+      "resourceName": "sql-orders",
+      "costUsd": 45.45,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-17",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.KeyVault/vaults/kv-shop-secrets",
+      "resourceName": "kv-shop-secrets",
+      "costUsd": 0.04,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-17",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Web/sites/app-api",
+      "resourceName": "app-api",
+      "costUsd": 9.24,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-17",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-dev/providers/Microsoft.Network/publicIPAddresses/pip-unused-01",
+      "resourceName": "pip-unused-01",
+      "costUsd": 0.12,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-18",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Compute/virtualMachines/vm-web-01",
+      "resourceName": "vm-web-01",
+      "costUsd": 9.85,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-18",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Compute/virtualMachines/vm-web-02",
+      "resourceName": "vm-web-02",
+      "costUsd": 9.36,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-18",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-analytics/providers/Microsoft.Compute/virtualMachines/vm-batch-01",
+      "resourceName": "vm-batch-01",
+      "costUsd": 24.83,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-18",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-dev/providers/Microsoft.Compute/virtualMachines/vm-dev-sneha",
+      "resourceName": "vm-dev-sneha",
+      "costUsd": 4.91,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-18",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-dev/providers/Microsoft.Compute/disks/disk-old-backup",
+      "resourceName": "disk-old-backup",
+      "costUsd": 4.88,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-18",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Storage/storageAccounts/stshopassets",
+      "resourceName": "stshopassets",
+      "costUsd": 1.72,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-18",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Sql/servers/databases/sql-orders",
+      "resourceName": "sql-orders",
+      "costUsd": 50.44,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-18",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.KeyVault/vaults/kv-shop-secrets",
+      "resourceName": "kv-shop-secrets",
+      "costUsd": 0.04,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-18",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Web/sites/app-api",
+      "resourceName": "app-api",
+      "costUsd": 9.76,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-18",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-dev/providers/Microsoft.Network/publicIPAddresses/pip-unused-01",
+      "resourceName": "pip-unused-01",
+      "costUsd": 0.13,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-19",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Compute/virtualMachines/vm-web-01",
+      "resourceName": "vm-web-01",
+      "costUsd": 9.25,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-19",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Compute/virtualMachines/vm-web-02",
+      "resourceName": "vm-web-02",
+      "costUsd": 9.41,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-19",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-analytics/providers/Microsoft.Compute/virtualMachines/vm-batch-01",
+      "resourceName": "vm-batch-01",
+      "costUsd": 24.42,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-19",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-dev/providers/Microsoft.Compute/virtualMachines/vm-dev-sneha",
+      "resourceName": "vm-dev-sneha",
+      "costUsd": 5.08,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-19",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-dev/providers/Microsoft.Compute/disks/disk-old-backup",
+      "resourceName": "disk-old-backup",
+      "costUsd": 4.69,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-19",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Storage/storageAccounts/stshopassets",
+      "resourceName": "stshopassets",
+      "costUsd": 1.87,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-19",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Sql/servers/databases/sql-orders",
+      "resourceName": "sql-orders",
+      "costUsd": 53.7,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-19",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.KeyVault/vaults/kv-shop-secrets",
+      "resourceName": "kv-shop-secrets",
+      "costUsd": 0.04,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-19",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Web/sites/app-api",
+      "resourceName": "app-api",
+      "costUsd": 9.85,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-19",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-dev/providers/Microsoft.Network/publicIPAddresses/pip-unused-01",
+      "resourceName": "pip-unused-01",
+      "costUsd": 0.13,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-20",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Compute/virtualMachines/vm-web-01",
+      "resourceName": "vm-web-01",
+      "costUsd": 9.98,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-20",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Compute/virtualMachines/vm-web-02",
+      "resourceName": "vm-web-02",
+      "costUsd": 8.67,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-20",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-analytics/providers/Microsoft.Compute/virtualMachines/vm-batch-01",
+      "resourceName": "vm-batch-01",
+      "costUsd": 22.67,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-20",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-dev/providers/Microsoft.Compute/virtualMachines/vm-dev-sneha",
+      "resourceName": "vm-dev-sneha",
+      "costUsd": 4.62,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-20",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-dev/providers/Microsoft.Compute/disks/disk-old-backup",
+      "resourceName": "disk-old-backup",
+      "costUsd": 4.12,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-20",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Storage/storageAccounts/stshopassets",
+      "resourceName": "stshopassets",
+      "costUsd": 1.65,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-20",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Sql/servers/databases/sql-orders",
+      "resourceName": "sql-orders",
+      "costUsd": 45.12,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-20",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.KeyVault/vaults/kv-shop-secrets",
+      "resourceName": "kv-shop-secrets",
+      "costUsd": 0.04,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-20",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-shop-prod/providers/Microsoft.Web/sites/app-api",
+      "resourceName": "app-api",
+      "costUsd": 10.29,
+      "currency": "USD"
+    },
+    {
+      "date": "2026-11-20",
+      "resourceId": "/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/rg-dev/providers/Microsoft.Network/publicIPAddresses/pip-unused-01",
+      "resourceName": "pip-unused-01",
+      "costUsd": 0.13,
+      "currency": "USD"
+    }
+  ]
+}

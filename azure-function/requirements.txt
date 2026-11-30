@@ -1,0 +1,3 @@
+# The Functions platform manages azure-functions-worker; don't add it here.
+azure-functions>=2.2.0b3
+mcp
